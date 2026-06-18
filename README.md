@@ -4,7 +4,7 @@
 
 A data enthusiast with a background in construction and tertiary education fields. 
 
-- 🔍I'm currently learning on Machine learning
+- 🔍I'm currently learning on AI Agent (focusing on ADK) 
 - 🤝Ask me about Excel, Python, PowerB!, Machine Learning, AI
 
 <br>
