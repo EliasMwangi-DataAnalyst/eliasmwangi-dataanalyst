@@ -45,11 +45,11 @@ A data enthusiast with a background in construction and tertiary education field
 
 ## 📕 Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [6 Hatica Alternatives Worth Switching To](https://medium.com/@contentwriterelias/6-hatica-alternatives-worth-switching-to-5a6a2b0479bc?source=rss-e8ba6fb044bf------2)
 - [The Role of Data Security in Preserving Data Privacy: A Cybersec and Data Expert&#39;s Top 3 Approaches](https://medium.com/@contentwriterelias/the-role-of-data-security-in-preserving-data-privacy-a-cybersec-and-data-experts-top-3-approaches-0c15b0512d39?source=rss-e8ba6fb044bf------2)
 - [From Imbalance to Impact: Improving F1 Score in Practice](https://medium.com/@contentwriterelias/from-imbalance-to-impact-improving-f1-score-in-practice-ceddfd2a69ad?source=rss-e8ba6fb044bf------2)
 - [Classification in Machine Learning: How Supervised Learning Powers AI](https://medium.com/@contentwriterelias/classification-in-machine-learning-how-supervised-learning-powers-ai-06b4797c4a9b?source=rss-e8ba6fb044bf------2)
 - [Debugging Type I and Type II Errors for Data Analysis](https://medium.com/@contentwriterelias/debugging-type-i-and-type-ii-errors-for-data-analysis-d87871661138?source=rss-e8ba6fb044bf------2)
-- [A Data-Focused Look at EPL Teams: Which Premier League Teams Win More](https://medium.com/@contentwriterelias/a-data-focused-look-at-epl-teams-which-premier-league-teams-win-more-7996009c6950?source=rss-e8ba6fb044bf------2)
 <!-- BLOG-POST-LIST:END -->
 
 <hr>
